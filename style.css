@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0b0b10;
+  color: white;
+}
+
+/* GRID */
+.dashboard {
+  display: grid;
+  grid-template-columns: 220px 65% 35%;
+  grid-template-rows: 70px 1fr;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
+
+  background: #111018;
+  padding: 12px;
+  border-right: 2px solid #ff7a18;
+}
+
+/* HEADER */
+.header {
+  grid-column: 2 / 4;
+  grid-row: 1 / 2;
+
+  background: #151522;
+  padding: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-bottom: 2px solid #ff7a18;
+}
+
+/* LEFT HEADER */
+.left-header {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* SEARCH */
+.search {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  background: #222236;
+  color: white;
+}
+
+/* RIGHT HEADER (FIXED BACK) */
+.right-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+/* ICONS */
+.top-icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* BUTTONS */
+.actions button {
+  background: #ff7a18;
+  border: none;
+  padding: 4px 8px;
+  margin-left: 4px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* MAIN AREA */
+.main-content {
+  grid-column: 2 / 4;
+  grid-row: 2 / 3;
+
+  display: grid;
+  grid-template-columns: 65% 35%;
+  gap: 10px;
+
+  padding: 10px;
+}
+
+/* MOVIES */
+.movies {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+/* CARDS */
+.card {
+  background: #1a1a24;
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 3px solid #ff7a18;
+}
+
+/* WIDGETS — FULL STRETCH FIX */
+.widgets {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 10px;
+  justify-content: flex-start;
+}
+/* BOXES */
+.box {
+  background: #151522;
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 3px solid #ff7a18;
+}
